@@ -1,7 +1,7 @@
 # nOS Documentation
 
-## [Configuration](nOSConfig.md)
+## [[Configuration|nOSConfig]]
 
 ## API Reference
 
-* [nOS_ThreadCreate](nOS_ThreadCreate.md)
+* [[nOS_ThreadCreate|nOS_ThreadCreate]]
