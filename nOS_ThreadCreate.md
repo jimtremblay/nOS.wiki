@@ -45,13 +45,13 @@ Create a new thread and add it to the list of threads managed by the scheduler.
 
 ## Return
 
-|Return             |     |Description                                                |
-|:------------------|:---:|:----------------------------------------------------------|
-|**NOS_OK**         |     |Thread created sucessfully.                                |
-|**NOS_E_INV_OBJ**  |     |Pointer to the *nOS_Thread* object is invalid.             |
-|**NOS_E_INV_VAL**  |     |Some parameters are invalid.                               |
-|**NOS_E_INV_PRIO** |     |Requested priority is higher than allowed by configuration.|
-|**NOS_E_INV_STATE**|     |State of the thread given in parameter is invalid.         |
+|Return             |Description                                                |
+|:------------------|:----------------------------------------------------------|
+|**NOS_OK**         |Thread created sucessfully.                                |
+|**NOS_E_INV_OBJ**  |Pointer to the *nOS_Thread* object is invalid.             |
+|**NOS_E_INV_VAL**  |Some parameters are invalid.                               |
+|**NOS_E_INV_PRIO** |Requested priority is higher than allowed by configuration.|
+|**NOS_E_INV_STATE**|State of the thread given in parameter is invalid.         |
 
 ## Notes
 

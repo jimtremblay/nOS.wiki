@@ -14,10 +14,10 @@ Initialize kernel and system threads enabled by the configuration. It should be 
 
 ## Return
 
-|Return        |     |Description                     |
-|:-------------|:---:|:-------------------------------|
-|**NOS_OK**    |     |Kernel initialized successfully.|
-|**NOS_E_INIT**|     |Kernel already initialized.     |
+|Return        |Description                     |
+|:-------------|:-------------------------------|
+|**NOS_OK**    |Kernel initialized successfully.|
+|**NOS_E_INIT**|Kernel already initialized.     |
 
 ## Notes
 

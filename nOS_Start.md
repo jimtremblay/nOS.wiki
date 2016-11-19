@@ -14,16 +14,16 @@ Unlock context switching, call user callback and do first scheduling.
 
 ## Parameters
 
-|Parameter   |     |Description                                                                                                                                                                                                                                               |
-|:-----------|:---:|:--------------------------------------------------------------------------------------------------------------|
-|**callback**|     |Function pointer to call between context switching unlocking and first scheduling. Can give NULL if not needed.|
+|Parameter   |Description                                                                                                                                                                                                                                               |
+|:-----------|:--------------------------------------------------------------------------------------------------------------|
+|**callback**|Function pointer to call between context switching unlocking and first scheduling. Can give NULL if not needed.|
 
 ## Return
 
-|Return           |     |Description                 |
-|:----------------|:---:|:---------------------------|
-|**NOS_OK**       |     |Kernel started successfully.|
-|**NOS_E_RUNNING**|     |Kernel already started.     |
+|Return           |Description                 |
+|:----------------|:---------------------------|
+|**NOS_OK**       |Kernel started successfully.|
+|**NOS_E_RUNNING**|Kernel already started.     |
 
 ## Notes
 
