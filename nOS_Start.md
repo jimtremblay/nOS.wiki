@@ -5,7 +5,7 @@
 ## Definition
 
 ```c
-nOS_Error nOS_Init (nOS_Callback callback);
+nOS_Error nOS_Start (nOS_Callback callback);
 ```
 
 ## Description
