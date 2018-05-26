@@ -5,7 +5,7 @@
 ## Definition
 
 ```c
-nOS_Error nOS_Start (nOS_Callback callback);
+nOS_Error nOS_Start (void);
 ```
 
 ## Description
@@ -16,7 +16,7 @@ Unlock context switching, call user callback and do first scheduling.
 
 |Parameter   |Description                                                                                                                                                                                                                                               |
 |:-----------|:--------------------------------------------------------------------------------------------------------------|
-|**callback**|Function pointer to call between context switching unlocking and first scheduling. Can give NULL if not needed.|
+
 
 ## Return
 
