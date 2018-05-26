@@ -1,5 +1,5 @@
 # nOS Documentation
-
+## [[Installation|nOSInstall]]
 ## [[Configuration|nOSConfig]]
 
 ## API Reference
