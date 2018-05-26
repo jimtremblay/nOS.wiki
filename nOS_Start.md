@@ -35,12 +35,6 @@ Unlock context switching, call user callback and do first scheduling.
 ```c
 #include "nOS.h"
 
-void Systick_Start(void)
-{
-    // Initialise timer that will be used as system tick at *NOS_CONFIG_TICKS_PER_SECOND* frequency
-    // Start timer
-}
-
 void main(void)
 {
     disable_interrupts();
@@ -50,7 +44,7 @@ void main(void)
 
     // nOS objects creation
 
-    nOS_Start(Systick_Start);
+    nOS_Start();
 
     enable_interrupts();
 
